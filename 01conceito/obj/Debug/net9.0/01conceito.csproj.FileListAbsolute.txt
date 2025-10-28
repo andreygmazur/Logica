@@ -1,0 +1,14 @@
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\01conceito\bin\Debug\net9.0\01conceito.exe
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\01conceito\bin\Debug\net9.0\01conceito.deps.json
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\01conceito\bin\Debug\net9.0\01conceito.runtimeconfig.json
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\01conceito\bin\Debug\net9.0\01conceito.dll
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\01conceito\bin\Debug\net9.0\01conceito.pdb
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\01conceito\obj\Debug\net9.0\01conceito.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\01conceito\obj\Debug\net9.0\01conceito.AssemblyInfoInputs.cache
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\01conceito\obj\Debug\net9.0\01conceito.AssemblyInfo.cs
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\01conceito\obj\Debug\net9.0\01conceito.csproj.CoreCompileInputs.cache
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\01conceito\obj\Debug\net9.0\01conceito.dll
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\01conceito\obj\Debug\net9.0\refint\01conceito.dll
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\01conceito\obj\Debug\net9.0\01conceito.pdb
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\01conceito\obj\Debug\net9.0\01conceito.genruntimeconfig.cache
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\01conceito\obj\Debug\net9.0\ref\01conceito.dll

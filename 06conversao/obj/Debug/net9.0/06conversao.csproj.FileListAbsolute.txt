@@ -1,0 +1,14 @@
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\06conversao\bin\Debug\net9.0\06conversao.exe
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\06conversao\bin\Debug\net9.0\06conversao.deps.json
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\06conversao\bin\Debug\net9.0\06conversao.runtimeconfig.json
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\06conversao\bin\Debug\net9.0\06conversao.dll
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\06conversao\bin\Debug\net9.0\06conversao.pdb
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\06conversao\obj\Debug\net9.0\06conversao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\06conversao\obj\Debug\net9.0\06conversao.AssemblyInfoInputs.cache
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\06conversao\obj\Debug\net9.0\06conversao.AssemblyInfo.cs
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\06conversao\obj\Debug\net9.0\06conversao.csproj.CoreCompileInputs.cache
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\06conversao\obj\Debug\net9.0\06conversao.dll
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\06conversao\obj\Debug\net9.0\refint\06conversao.dll
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\06conversao\obj\Debug\net9.0\06conversao.pdb
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\06conversao\obj\Debug\net9.0\06conversao.genruntimeconfig.cache
+C:\Users\andre\OneDrive\Área de Trabalho\Logica e Algoritimo - C#\06conversao\obj\Debug\net9.0\ref\06conversao.dll
